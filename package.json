@@ -1,7 +1,14 @@
 {
    "name": "setuphelm",
-   "version": "5.0.1",
+   "version": "5.1.0",
    "private": true,
+   "devEngines": {
+      "packageManager": {
+         "name": "npm",
+         "version": ">=11.10.0",
+         "onFail": "error"
+      }
+   },
    "description": "Setup helm",
    "author": "Anumita Shenoy",
    "license": "MIT",
@@ -12,7 +19,7 @@
       "@actions/io": "^3.0.2",
       "@actions/tool-cache": "4.0.0",
       "@octokit/action": "^8.0.4",
-      "semver": "^7.8.5"
+      "semver": "^7.8.6"
    },
    "main": "lib/index.js",
    "scripts": {
@@ -25,11 +32,11 @@
       "prepare": "husky"
    },
    "devDependencies": {
-      "@types/node": "^26.2.0",
+      "@types/node": "^26.6.11",
       "esbuild": "^0.28",
       "husky": "^9.1.7",
-      "prettier": "^3.9.6",
+      "prettier": "^3.10.2",
       "typescript": "^7.0.2",
-      "vitest": "^4"
+      "vitest": "^5"
    }
 }
